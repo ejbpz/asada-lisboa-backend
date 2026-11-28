@@ -198,3 +198,18 @@ The documentation includes API versioning support and JWT Bearer authentication 
 The application uses **Serilog** for structured logging, with file-based logging configured through the application settings.
 
 Log files are configured with daily rolling intervals and file size limits.
+
+
+## Author
+
+Developed and maintained by **ejbpz**.
+
+## License
+
+Copyright (C) 2026 ejbpz.
+
+This project is licensed under the **GNU General Public License v3.0 only**.
+
+You are free to use, study, modify, and distribute this software under the terms and conditions of the license.
+
+See the [LICENSE](LICENSE) file for the complete license text.
