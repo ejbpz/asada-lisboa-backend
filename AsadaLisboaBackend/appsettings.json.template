@@ -19,7 +19,7 @@
     "DomainReceipts": "receipts url"
   },
   "ConnectionStrings": {
-    "AsadaLisboaDB": "Server=localhost;Database=AsadaLisboaDB;User Id=sa;Password=your_password;"
+    "AsadaLisboaDB": "Host=localhost;Port=5432;Database=AsadaLisboaDB;Username=postgres;Password=your_password;"
   },
   "ContactEmailOptions": {
     "ContactEmail": "example@email.com"
