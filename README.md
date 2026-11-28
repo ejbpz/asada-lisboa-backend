@@ -46,6 +46,7 @@ Dependencies between layers are managed through **Dependency Injection**.
 - **Authentication:** ASP.NET Core Identity, JWT
 - **API Documentation:** Swagger / OpenAPI
 - **Logging:** Serilog
+- **Email:** Resend
 - **Containerization:** Docker
 
 ## Getting Started
@@ -54,6 +55,7 @@ Dependencies between layers are managed through **Dependency Injection**.
 
 - .NET 8 SDK
 - PostgreSQL
+- Resend Token
 - Entity Framework Core CLI
 
 Install the EF Core CLI if it is not already available:
@@ -118,6 +120,16 @@ dotnet run --project AsadaLisboaBackend
 By default, the application uses the configuration provided by ASP.NET Core. Make sure the required environment variables and database connection are configured before starting the application.
 
 ## Docker
+
+A pre-built Docker image is available on Docker Hub:
+
+[**ejbpz/asada-lisboa-backend**](https://hub.docker.com/r/ejbpz/asada-lisboa-backend)
+
+You can pull the image using:
+
+```bash
+docker pull ejbpz/asada-lisboa-backend:ana
+```
 
 The repository includes a multi-stage Dockerfile to build and publish the application.
 
